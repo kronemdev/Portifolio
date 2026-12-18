@@ -2,7 +2,7 @@
 
 Este é o meu portfólio profissional, desenvolvido para centralizar meus projetos, minhas habilidades técnicas e minha trajetória como **Desenvolvedor Back-End**. O design foi pensado para unir uma estética moderna ("Dark Mode" e "Glassmorphism") com alta performance e responsividade, focando na melhor experiência para o usuário (Mobile-First).
 
-🔗 **Acesse o portfólio online:** [https://kronemdev.github.io/Portifolio/](https://kronemdev.github.io/Portifolio/)
+🔗 **Acesse o portfólio online:** [https://www.kronemdev.com.br](https://www.kronemdev.com.br)
 
 ---
 
